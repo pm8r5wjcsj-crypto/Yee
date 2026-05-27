@@ -1,0 +1,130 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #07140d;
+  color: #f3e3b3;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.hero {
+  min-height: 100vh;
+  background:
+    linear-gradient(rgba(7, 20, 13, 0.75), rgba(7, 20, 13, 0.95)),
+    url("yee.jpg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.logo {
+  width: 260px;
+  max-width: 90%;
+  border-radius: 18px;
+  margin-bottom: 25px;
+  box-shadow: 0 0 40px rgba(130, 180, 90, 0.45);
+}
+
+h1 {
+  font-size: clamp(42px, 8vw, 92px);
+  color: #d6f29b;
+  line-height: 0.95;
+  text-shadow: 0 0 18px rgba(120, 255, 90, 0.35);
+}
+
+.tagline {
+  max-width: 700px;
+  margin: 25px auto;
+  font-size: 22px;
+  color: #f5e6bd;
+}
+
+.buttons {
+  margin-top: 30px;
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn {
+  text-decoration: none;
+  color: #07140d;
+  background: #b6e56c;
+  padding: 15px 28px;
+  border-radius: 999px;
+  font-weight: 900;
+  transition: 0.2s ease;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  background: #d6f29b;
+}
+
+.btn.secondary {
+  background: transparent;
+  color: #d6f29b;
+  border: 2px solid #b6e56c;
+}
+
+.section {
+  padding: 90px 22px;
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+}
+
+.section h2 {
+  font-size: 42px;
+  color: #b6e56c;
+  margin-bottom: 25px;
+}
+
+.section p {
+  font-size: 20px;
+  line-height: 1.7;
+  margin-bottom: 18px;
+}
+
+.prophecy {
+  background: #112718;
+  padding: 70px 20px;
+  display: grid;
+  gap: 25px;
+  text-align: center;
+  font-size: 34px;
+  border-top: 1px solid #314d2c;
+  border-bottom: 1px solid #314d2c;
+}
+
+.prophecy span {
+  color: #f3e3b3;
+  font-weight: 800;
+}
+
+.tokenomics {
+  background: #0d1f13;
+  border: 1px solid #314d2c;
+  border-radius: 24px;
+  margin-top: 70px;
+  margin-bottom: 70px;
+}
+
+.ca {
+  word-break: break-all;
+  color: #d6f29b;
+}
+
+footer {
+  text-align: center;
+  padding: 30px 20px;
+  background: #050c08;
+  color: #8fa784;
+  font-size: 14px;
+}
